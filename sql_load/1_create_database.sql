@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS my_sql_course;
+
+-- DROP DATABASE IF EXISTS sql_course;
